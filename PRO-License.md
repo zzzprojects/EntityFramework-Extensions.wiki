@@ -1,6 +1,6 @@
 Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
 
-Learn more about the **[PRO Version](http://entityframework-extensions.net/)**
+Learn more about the **[PRO Version](http://entityframework-extensions.net/#pro)**
 
 ## Setup License
 Upon purchase completion, an email will be sent with your license key information.
