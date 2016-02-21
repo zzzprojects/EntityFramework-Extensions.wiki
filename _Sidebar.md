@@ -15,7 +15,7 @@
 [PRO License][pro_license]
 
 [getting_started]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Getting-Started
-[bulk_savechanges_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-Operations-Methods
+[bulk_savechanges_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-SaveChanges-Methods
 [bulk_operations_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-Operations-Methods
 [fromquery_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/FromQuery-Methods
 [performance_tuning_options]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Performance-Tuning-Options
