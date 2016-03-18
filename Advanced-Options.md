@@ -14,8 +14,13 @@ Set your configurationg globally (for all instances) or by instance.
 BulkOperationManager.BulkOperationBuilder = operation => operation.BatchSize = 1000;
 
 // Set Instance Configuration
-var bulk = new BulkOperation(connection);
-bulk.BatchSize = 100;
+using (var ctx = new EntitiesContext())
+{
+	ctx.BulkSaveChanges(list, operation =>
+	{
+		operation.BatchSize = 1000;
+	});
+}
 ```
 
 ## Auditing
