@@ -31,13 +31,13 @@ Audit what happen in your database when a bulk operation is being executed. Know
 - AuditMode
 
 ```csharp
-List<AuditEntry> auditEntries = null;
+List<AuditEntry> auditEntries = new List<AuditEntry>();
 using (var ctx = new EntitiesContext())
 {
 	ctx.BulkSaveChanges(list, operation =>
 	{
 		operation.UseAudit = true;
-		operation.BulkOperationExecuted = bulkOperation => auditEntries = bulkOperation.AuditEntries;
+		operation.BulkOperationExecuted = bulkOperation => auditEntries.AddRange(bulkOperation.AuditEntries);
 	});
 }
 
