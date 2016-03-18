@@ -29,7 +29,7 @@ Audit what happen in your database when a bulk operation is being executed. Know
 List<AuditEntry> auditEntries = null;
 using (var ctx = new EntitiesContext())
 {
-	ctx.BulkInsert(list, operation =>
+	ctx.BulkSaveChanges(list, operation =>
 	{
 		operation.UseAudit = true;
 		operation.BulkOperationExecuted = bulkOperation => auditEntries = bulkOperation.AuditEntries;
@@ -54,12 +54,15 @@ Customize bulk operations before and after the bulk operation is executed.
 - BulkOperationExecuted
 
 ```csharp
-List<AuditEntry> entries;
-
-bulk.BulkOperationExecuting += operation => operation.UseAudit = true;
-bulk.BulkOperationExecuted += operation => entries = operation.AuditEntries;
-
-bulk.BulkMerge(dt);
+using (var ctx = new EntitiesContext())
+{
+	ctx.BulkSaveChanges(operation =>
+	{
+		operation.UseAudit = true;
+		operation.BulkOperationExecuting = bulkOperation => { /* configuration */ };
+		operation.BulkOperationExecuted = bulkOperation =>  { /* configuration */ };
+	});
+}
 ```
 
 ## Logging
@@ -71,13 +74,14 @@ Log everything happening in your database.
 - LogDump
 
 ```csharp
-// Log using an event every time an action occurs
-bulk.Log += s => sb.AppendLine(s);
-
-// Log automatically and get result for all actions from LogDump property
-bulk.UseLogDump = true;
-bulk.BulkMerge(dt);
-var log = bulk.LogDump;
+StringBuilder logger = new StringBuilder();
+using (var ctx = new EntitiesContext())
+{
+	ctx.BulkSaveChanges(operation =>
+	{
+		operation.Log += s => logger.AppendLine(s);
+	});
+}
 ```
 
 ## Transient Error
@@ -88,9 +92,15 @@ Manage how transient error should be handled.
 - RetryInterval
 
 ```csharp
-// Retry 3 times when a transient error occurs
-bulk.RetryCount = 3;
+using (var ctx = new EntitiesContext())
+{
+	ctx.BulkSaveChanges(operation =>
+	{
+		// Retry 3 times when a transient error occurs
+		operation.RetryCount = 3;
 
-// Retry after 100 ms if a transient error occurs
-bulk.RetryInterval = new TimeSpan(100);
+		// Retry after 100 ms if a transient error occurs
+		operation.RetryInterval = new TimeSpan(100);
+	});
+}
 ```
