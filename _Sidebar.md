@@ -10,6 +10,7 @@
 
 **Options**
 
+- [Advanced][advanced]
 - [Performance Tuning][performance_tuning_options]
 
 [PRO License][pro_license]
@@ -18,5 +19,6 @@
 [bulk_savechanges_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-SaveChanges-Methods
 [bulk_operations_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-Operations-Methods
 [fromquery_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/FromQuery-Methods
+[advanced]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Advanced-Options
 [performance_tuning_options]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Performance-Tuning-Options
 [pro_license]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/PRO-License
