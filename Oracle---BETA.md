@@ -9,13 +9,18 @@ We run over 3000 unit tests but due to the complexity of Oracle, we need your he
 For Entity Framework, only [DevArt](https://www.devart.com/dotconnect/oracle/) provider is currently supported.
 
 ## How long the BETA will last?
-We expect the BETA to last two weeks.
+We expect the BETA to last three weeks.
 
 However, it will take as long as it should take to make it stable.
 
+## I want to test, how can I download the Oracle BETA version?
+Simply download the library as you usually do: https://www.nuget.org/packages/Z.EntityFramework.Extensions/
+
+The Oracle BETA is already part of the library.
+
 ## Can I install the BETA in a production environment?
 
-Unless for testing purpose, it's highly not recommended! The BETA should not last very long.
+Unless for testing purpose, it's highly not recommended! The BETA should not last very long, and we expect to close it at the end of the August.
 
 ## Which column type is supported?
 - BLOB
@@ -40,12 +45,16 @@ Unless for testing purpose, it's highly not recommended! The BETA should not las
 - LONG
 - LONG RAW
 
+_We are not sure yet if they will ever be supported!_
+
 ## Which common error may I found?
-We expect most error will come for unsupported types.
+We expect most error will come about unsupported types:
 - Type not supported yet (LazyType): {0}
 - Type not supported yet (LazyDbType): {0}
 
 While these errors have very easy to fix, they are harder to find.
 
 ## I have found a bug! What should I do?
-Please report us directly any errors you find: info@zzzprojects.com
+Please report us any errors directly: info@zzzprojects.com
+
+Fixing issue reported will be our priority #1, so you can expect a new release under 24h.
