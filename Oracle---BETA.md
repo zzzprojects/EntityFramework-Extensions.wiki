@@ -21,6 +21,9 @@ Simply download the library as you usually do
 
 The Oracle BETA is already part of the library.
 
+## Will the performance will be even faster in the future?
+There is still a lot of possible improvement for Oracle, but we are currently looking for stability over micro performance amelioration.
+
 ## Can I install the BETA in a production environment?
 
 Unless for testing purpose, it's highly not recommended! The BETA should not last very long, and we expect to close it at the end of the August.
