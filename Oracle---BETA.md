@@ -15,7 +15,9 @@ We expect the BETA to last three weeks.
 However, it will take as long as it should take to make it stable.
 
 ## I want to test, how can I download the Oracle BETA version?
-Simply download the library as you usually do: https://www.nuget.org/packages/Z.EntityFramework.Extensions/
+Simply download the library as you usually do
+- Entity Framework: https://www.nuget.org/packages/Z.EntityFramework.Extensions/
+- Bulk Operations: https://www.nuget.org/packages/Z.BulkOperations/
 
 The Oracle BETA is already part of the library.
 
