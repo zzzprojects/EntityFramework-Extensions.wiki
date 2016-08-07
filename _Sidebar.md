@@ -15,6 +15,10 @@
 
 [PRO License][pro_license]
 
+---
+
+[Oracle BETA](https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Oracle---BETA)
+
 [getting_started]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Getting-Started
 [bulk_savechanges_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-SaveChanges-Methods
 [bulk_operations_methods]: https://github.com/zzzprojects/EntityFramework-Extensions/wiki/Bulk-Operations-Methods
