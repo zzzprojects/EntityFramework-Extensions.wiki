@@ -7,6 +7,7 @@ We run over 3000 unit tests but due to the complexity of Oracle, we need your he
 
 ## Which Oracle provider is supported?
 For Entity Framework, only [DevArt](https://www.devart.com/dotconnect/oracle/) provider is currently supported.
+For Bulk Operations, [DevArt](https://www.devart.com/dotconnect/oracle/)and [Oracle.DataAccess](http://www.oracle.com/technetwork/topics/dotnet/index-085163.html) is supported
 
 ## How long the BETA will last?
 We expect the BETA to last three weeks.
