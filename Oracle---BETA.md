@@ -1,7 +1,7 @@
 ## Description
 Oracle is almost here!
 
-On 2016-08-08, we released the first BETA version for Oracle support.
+On 2016-08-08, we released the support for Oracle in **BETA**.
 
 We run over 3000 unit tests but due to the complexity of Oracle, we need your help to ensure the stability of this provider.
 
