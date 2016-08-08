@@ -63,6 +63,7 @@ _We are not sure yet if they will ever be supported!_
 We expect most error will come about unsupported types:
 - Type not supported yet (LazyType): {0}
 - Type not supported yet (LazyDbType): {0}
+- ORA-00907: missing right parenthesis
 
 While these errors have very easy to fix, they are harder to find.
 
