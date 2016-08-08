@@ -15,11 +15,17 @@ We expect the BETA to last three weeks.
 However, it will take as long as it should take to make it stable.
 
 ## I want to test, how can I download the Oracle BETA version?
-Simply download the library as you usually do
-- Entity Framework: https://www.nuget.org/packages/Z.EntityFramework.Extensions/
-- Bulk Operations: https://www.nuget.org/packages/Z.BulkOperations/
+Simply download the BETA version of the library as you usually do
+- Entity Framework (3.10.0): https://www.nuget.org/packages/Z.EntityFramework.Extensions/
+- Bulk Operations (2.10.0): https://www.nuget.org/packages/Z.BulkOperations/
 
 The Oracle BETA is already part of the library.
+
+A Global Temporary Table "ZZZPROJECTS_SEQUENCE_INDEX_V1" has been created! Why?
+Creating and dropping table in way longer in Oracle than SQL Server. Our library is currently requiring this table to improve the performance.
+
+The INSERT is currently in review, so this table may not be any more required in the future.
+
 
 ## Will the performance will be even faster in the future?
 There is still a lot of possible improvement for Oracle, but we are currently looking for stability over micro performance amelioration.
