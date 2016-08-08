@@ -26,9 +26,15 @@ Creating and dropping table in way longer in Oracle than SQL Server. Our library
 
 The INSERT is currently in review, so this table may not be any more required in the future.
 
+## I did some benchmark, why do I get very small performance improvement?
+Most people that make benchmarking always forget to call the library a first time. Like Entity Framework first load which may take some seconds, our library also needs to JIT compile and cache model information.
+
+With few records, is true our library is currently slower than Entity Framework however with 10,000 records, you can expect BulkSaveChanges to be at least 10x faster than SaveChanges and BulkInsert to be at least 30x faster.
 
 ## Will the performance will be even faster in the future?
-There is still a lot of possible improvement for Oracle, but we are currently looking for stability over micro performance amelioration.
+There is still a lot of possible improvement for Oracle, but we are currently looking for stability over performance.
+
+We are constantly working on performance.
 
 ## Can I install the BETA in a production environment?
 
