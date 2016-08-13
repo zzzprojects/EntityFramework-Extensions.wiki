@@ -18,3 +18,19 @@ Z.EntityFramework.Extensions.LicenseManager.AddLicense("[LicenseName]", "[Licens
 - **Win Service:** Use the OnStart method to activate your license
 
 > The AddLicense must always be set before the first call to the library. Otherwise, the monthly trial will start.
+
+## How can I check if my license is valid?
+The validate method allow you to know whether your license is valid or not.
+```csharp
+// CHECK for default provider (SQL Server)
+if(!Z.EntityFramework.Extensions.LicenseManager.ValidateLicense())
+{
+   throw new Exception("Invalid License!");
+}
+
+// CHECK for a specific provider
+if (!Z.EntityFramework.Extensions.LicenseManager.ValidateLicense(ProviderType.MySql))
+{
+   throw new Exception("Invalid License!");
+}
+```
