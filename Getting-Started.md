@@ -38,3 +38,5 @@ Supported Provider
 - SQL Compact
 - MySQL
 - SQLite
+- PostgreSQL
+- Oracle
