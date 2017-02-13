@@ -1,1 +1,1 @@
-Documentation moved [here](http://www.zzzprojects.com/entity-framework-extensions/docs/tutorials/from-query-operations)
+Documentation moved [here](http://entityframework-extensions.net/documentation)
